@@ -3,6 +3,16 @@
 
 <br>
 
+## 2026-12-11 금
+
+```
+I usually take part in extracurricular activities.
+```
+
+- 나는 보통 과외 활동에 참여합니다.
+
+<br>
+
 ## 2026-12-10 목
 
 ```
