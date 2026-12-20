@@ -3,6 +3,16 @@
 
 <br>
 
+## 2026-12-21 월
+
+```
+Do you think this old suit will pass muster?
+```
+
+- 이 낡은 양복으로도 괜찮을까?
+
+<br>
+
 ## 2026-12-18 금
 
 ```
