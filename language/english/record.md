@@ -1,6 +1,18 @@
 
 # english
 
+
+
+## 2026-12-24 목
+
+```
+How long will it take to get my hair cut?
+```
+
+- 머리 자르는데 얼마나 걸릴까요?
+
+<br>
+
 ## 2026-12-23 수
 
 ```
