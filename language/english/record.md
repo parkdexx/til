@@ -2,7 +2,15 @@
 # english
 
 
+## 2026-12-30 수
 
+```
+Is my hair a good candidate for a perm?
+```
+
+- 제 머리가 파마해도 괜찮은 상태인가요?
+
+<br>
 
 ## 2026-12-29 화
 
